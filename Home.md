@@ -5,11 +5,11 @@ This is the wiki for the PDSim project.  The wiki is a work in progress and will
 ## Table of Contents
 
 ### User Guide
-* [Installation](Installation.md)
-* [Getting Started](GettingStarted.md)
+* [Installation](Installation)
+* [Getting Started](GettingStarted)
 
 ### PDsim Components
-* [Animations](Animations.md)
+* [Animations](Animations)
 
 
 ## Contributing
