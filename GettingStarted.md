@@ -9,7 +9,7 @@ This will also check if the PDSim server is running and if not will prompt a war
 If the server is running you will see a window like this:
 
 <p align="center">
-  <img src="img\newsim_window.png" alt="Create Simulation Window"/>
+  <img src="./img/newsim_window.png" alt="Create Simulation Window"/>
 </p>
 
 ### Unity Simulation Components
@@ -17,7 +17,7 @@ When you click `Create` a new scene will be created automatically with the simul
 For example:
 
 <p align="center">
-  <img src="img\simdata.png" alt="Simulation Components"/>
+  <img src="./img/simdata.png" alt="Simulation Components"/>
 </p>
 
 The example simulation `Blocks Demo` contains the following components:
