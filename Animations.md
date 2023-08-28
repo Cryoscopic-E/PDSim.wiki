@@ -142,6 +142,20 @@ This section describes the custom nodes provided by PDSim to help the user creat
 2. Next node
 3. `Renderer` component of the object that will change color
 
+### Play Sound Effect
+<p align="center">
+  <img src="./img/animation-soundeffect.png" alt="Create Simulation Window"/>
+</p>
+
+1. Previous node
+2. Next node
+3. The `AudioSource` component of the object that will play the sound
+4. The sound effect to play (AudioClip from Unity's assets)
+5. The volume of the sound effect
+6. The pitch of the sound effect
+
+
+
 ### Play Particle
 <p align="center">
   <img src="./img/animation-playparticle.png" alt="Create Simulation Window"/>
