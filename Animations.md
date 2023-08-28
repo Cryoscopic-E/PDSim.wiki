@@ -105,7 +105,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 9. The end Vector3 of the translation, can be used for other nodes
 
 
-#### Translate to Point
+### Translate to Point
 <p align="center">
   <img src="./img/animation-translatetopoint.png" alt="Create Simulation Window"/>
 </p>
@@ -119,7 +119,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 7. The duration of the translation in seconds
 8. The end Vector3 of the translation, can be used for other nodes
 
-#### Spawn Object
+### Spawn Object
 <p align="center">
   <img src="./img/animation-spawnobject.png" alt="Create Simulation Window"/>
 </p>
@@ -133,7 +133,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 7. The rotation of the spawned object
 
 
-#### Random Color
+### Random Color
 <p align="center">
   <img src="./img/animation-randomcolor.png" alt="Create Simulation Window"/>
 </p>
@@ -142,7 +142,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 2. Next node
 3. `Renderer` component of the object that will change color
 
-#### Play Particle
+### Play Particle
 <p align="center">
   <img src="./img/animation-playparticle.png" alt="Create Simulation Window"/>
 </p>
@@ -154,7 +154,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 5. Rotation of the particle system
 
 
-#### Change Sprite
+### Change Sprite
 <p align="center">
   <img src="./img/animation-changesprite.png" alt="Create Simulation Window"/>
 </p>
