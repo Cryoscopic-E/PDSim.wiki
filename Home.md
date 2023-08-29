@@ -2,16 +2,11 @@
 
 This is the wiki for the PDSim project.  The wiki is a work in progress and will be updated as the project progresses.
 
-## Table of Contents
 
-### User Guide
+### Start Here:
+
 * [Installation](Installation)
 * [Getting Started](GettingStarted)
-
-### PDsim Components
-* [Simulation Objects](SimulationObjects)
-* [Animations](Animations)
-
 
 ## Contributing
 
