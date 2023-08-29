@@ -9,6 +9,7 @@ This is the wiki for the PDSim project.  The wiki is a work in progress and will
 * [Getting Started](GettingStarted)
 
 ### PDsim Components
+* [Simulation Objects](SimulationObjects)
 * [Animations](Animations)
 
 

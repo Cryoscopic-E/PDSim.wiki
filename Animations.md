@@ -6,12 +6,12 @@ This section of the documentation describes how to create animations using Unity
 
 To create an animation a predicate start by navigate in the hierarchy under `Animations` like in the image below:
 <p align="center">
-  <img src="./img/hierarchy-anim-highlight.png" alt="Create Simulation Window"/>
+  <img src="./img/hierarchy-anim-highlight.png" alt="Hierarchy Animations"/>
 </p>
 
 Click on the `Animations` object, the inspector will show the following:
 <p align="center">
-  <img src="./img/animationslist.png" alt="Create Simulation Window"/>
+  <img src="./img/animationslist.png" alt="Fluent Animations"/>
 </p>
 
 #### Fluent Animations
@@ -26,7 +26,7 @@ Each Fluent Animation has:
 
 To create an animation graph, click on the `+` button on the `Fluent Animation` component for the predicate you want to create the animation for. This will prompt a modal window to help you create the animation graph.
 <p align="center">
-  <img src="./img/create-animation.png" alt="Create Simulation Window"/>
+  <img src="./img/create-animation.png" alt="Create Animation"/>
 </p>
 
 1. The name and parameters of the predicate animated
@@ -39,12 +39,12 @@ Click `Create` and the animation graph will be created and attached to the `Flue
 
 To edit an animation graph, click on the the new object created under the `Animations` object in the hierarchy:
 <p align="center">
-  <img src="./img/hierarchy-fluent-hightlight.png" alt="Create Simulation Window"/>
+  <img src="./img/hierarchy-fluent-hightlight.png" alt="Hierarchy Created Animation"/>
 </p>
 
 The inspector will show the following:
 <p align="center">
-  <img src="./img/animation-inspector.png" alt="Create Simulation Window"/>
+  <img src="./img/animation-inspector.png" alt="Animation Components"/>
 </p>
 
 1. Create custom variables to be used in the animation graph
@@ -58,7 +58,7 @@ The animation graph editor is a visual scripting tool that allows the user to cr
 
 PDSim automatically create 3 basic nodes for each animation graph:
 <p align="center">
-  <img src="./img/animationgraph-0.png" alt="Create Simulation Window"/>
+  <img src="./img/animationgraph-0.png" alt="Animation Graph Editor"/>
 </p>
 
 1. `Action Effect Event`, it's an event that is triggered whenever a predicate is added in the animation queue during the simulation (both init and action's effects)
@@ -71,7 +71,7 @@ The connections between the nodes are automatically created by PDSim. **Don't de
 
 Double click on the `Subgraph` node to open the animation definition:
 <p align="center">
-  <img src="./img/animationgraph-1.png" alt="Create Simulation Window"/>
+  <img src="./img/animationgraph-1.png" alt="Animation Graph: Definition"/>
 </p>
  
 1. The data of the predicate animated (e.g. `?t - thing` and `?l - location`) passed as GameObjects.
@@ -91,7 +91,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 
 ### Translate To Object
 <p align="center">
-  <img src="./img/animation-translatetoobject.png" alt="Create Simulation Window"/>
+  <img src="./img/animation-translatetoobject.png" alt="Translate To Object Node"/>
 </p>
 
 1. Previous node
@@ -107,7 +107,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 
 ### Translate to Point
 <p align="center">
-  <img src="./img/animation-translatetopoint.png" alt="Create Simulation Window"/>
+  <img src="./img/animation-translatetopoint.png" alt="Translate To Point Node"/>
 </p>
 
 1. Previous node
@@ -121,7 +121,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 
 ### Spawn Object
 <p align="center">
-  <img src="./img/animation-spawnobject.png" alt="Create Simulation Window"/>
+  <img src="./img/animation-spawnobject.png" alt="Spawn Object Node"/>
 </p>
 
 1. Previous node
@@ -135,7 +135,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 
 ### Random Color
 <p align="center">
-  <img src="./img/animation-randomcolor.png" alt="Create Simulation Window"/>
+  <img src="./img/animation-randomcolor.png" alt="Random Color Node"/>
 </p>
 
 1. Previous node
@@ -144,7 +144,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 
 ### Play Sound Effect
 <p align="center">
-  <img src="./img/animation-soundeffect.png" alt="Create Simulation Window"/>
+  <img src="./img/animation-soundeffect.png" alt="Play Sound Effect Node"/>
 </p>
 
 1. Previous node
@@ -158,7 +158,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 
 ### Play Particle
 <p align="center">
-  <img src="./img/animation-playparticle.png" alt="Create Simulation Window"/>
+  <img src="./img/animation-playparticle.png" alt="Play Particle Node"/>
 </p>
 
 1. Previous node
@@ -170,7 +170,7 @@ This section describes the custom nodes provided by PDSim to help the user creat
 
 ### Change Sprite
 <p align="center">
-  <img src="./img/animation-changesprite.png" alt="Create Simulation Window"/>
+  <img src="./img/animation-changesprite.png" alt="Change Sprite Node"/>
 </p>
 
 1. Previous node
