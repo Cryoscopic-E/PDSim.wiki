@@ -9,12 +9,13 @@ For example the image below show the customization of the types for a simplified
 ## Customising a Simulation Object
 
 To customise a simulation object, navigate in the project folder under `_Simulations > *Simulation Name* > Objects`.
-For example, the image below show where to find the `van` object for the `robot warehouse` domain.
+For example, the image below show where to find the `van` object.
+
 <p align="center">
   <img src="./img/hierarchy-objects-highlight.png" alt="Create Simulation Window"/>
 </p>
 
-1. Expand the current siumaltion folder named after what you have specified as simulation name when creating a new scene ([Getting Started](GettingStarted)).
+1. Expand the current simulation folder named after what you have specified as simulation name when creating a new scene ([Getting Started](GettingStarted)).
 2. Double click on the object you want to customise. This will open a `prefab editor` in the scene view.
 
 ### Prefab Editor
@@ -24,14 +25,29 @@ For example, the image below show where to find the `van` object for the `robot 
 </p>
 
 1. The main scene view.
-2. The root of the prefab, in this case the `van` object. This is the object that will be instantiated in the scene when the simulation is run. Click on the `van` object to select it, the inspector will show the `PdSimSimulationObject` components (5,6,7).
-3. The `Points` object is a child of the simulation object and contains the points that can be used to move the object and points that represent particular areas of the objets. For example the van had a `Cargo` point that will be used to animate the box loading and unloading. A `Base` point that is used as a offset reference to animate the van moving.
-4. The `Models` object is a child of the simulation object and contains the models that will be used to represent the object in the scene. In this case the mesh of the van is divided in `body` and `wheels`. These can be used in animation to change colour, animate the wheels rotation, etc.
-5. The `PdSimSimulationObject` component.
+2. The root of the prefab, in this case the `truck` object. This is the object that will be instantiated in the scene when the simulation is run. Click on the `truck` object to select it, the inspector will show the `PdSimSimulationObject` components (3,4,5).
+3. The `PdSimSimulationObject` component.
+4. The `RigidBody` component. This is automatically added to the object and set as `Kinematic` to allow the object to be moved by the simulation.
+5. The `Box Collider` component. This is automatically added to the object to allow the object to interact with other objects in the scene.
 6. The variables of the simulation object. These are the variables that can be used in the animation graph to animate the object. These are automatically populated to hold references of the points and models of the object.
 7. The Script Machine component. You can use this to create a custom logic that runs when you presse the play button.
 
-#### Points
+
+### Add Components to Object Variables
+
+The user can add components to the object variables to customise the object. For example, in the image the `truvk` object has several `Mesh Renderer` components to represent the wheels, the body and the door (point 2). The image below shows the components of the `body` of the van model. To add the Mesh Renderer component to the object variables, click on the `Add To Variables` button in the inspector as highlighted in the image.
+
+<p align="center">
+  <img src="./img/add-to-variables.png" alt="Add To Variables"/>
+</p>
+
+This will add the Mesh Renderer component selected to the object variables as shown in the image below. You can then use this in the animation graph to animate the object.
+
+<p align="center">
+  <img src="./img/variables-added.png" alt="Variables Added"/>
+</p>
+
+<!-- #### Points
 
 To add a new point, right click on the `Points` object and select `Create Empty`. Then rename the new object to the name of the point. For example, in the image above a new point named `Cargo` has been created. If you click on the new point you can move it aorund the scene using the 3D axis gizmo.
 
@@ -39,7 +55,7 @@ To add a new point, right click on the `Points` object and select `Create Empty`
 
 To add a new model, you can simply drag and drop a new model from the project folder into the `Models` object. For example, in the image above the body and wheels of the van have been added as models by dragging and dropping them from the project folder using the free model pack provided with PDSim (Assets > Models > ...).
 
-**Note**: For PDSim automatical assign the reference of a model in the variable componet, the object directly under the `Models` object must have a `Renderer` component.
+**Note**: For PDSim automatical assign the reference of a model in the variable componet, the object directly under the `Models` object must have a `Renderer` component. -->
 
 #### PdSimSimulationObject
 
@@ -66,12 +82,7 @@ You can provide a movement setting file to the `Movement Settings` field. You ca
 
 #### Variables and Animation Graph
 
-<p align="center">
-  <img src="./img/variables-and-graph.png" alt="Variables"/>
-</p>
-
-The variables of the simulation object are automatically populated to hold references of the points and models of the object. These can be used in the animation graph to animate the object.
-These can be used in the animation graph by dragging and dropping them from the inspector into the graph editor.
+After the user added the components to the object variables, the user can create a custom logic that runs when the simulation starts, or when a predicate is added in the animation queue during the simulation. This is done by creating a custom logic in the `Script Machine` component.
 
 <u>***Example***:</u> *Change random color of the van body on start.*
 
